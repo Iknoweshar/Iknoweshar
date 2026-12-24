@@ -44,9 +44,9 @@ I've also worked on other exploits.
 
 ### Games I've worked on
 
-| +1 Keyboard Escape | [bridger: WESTERN](https://www.roblox.com/games/99449877692519) |
+| +1 Speed Keyboard Escape | bridger: WESTERN |
 |:---:|:---:|
-| <img src="./images/keyboard.png" alt="+1 Keyboard Escape" width="400" /> | <img src="./images/bridger.png" alt="bridger: WESTERN" width="400" /> |
+| <img src="./images/keyboard.png" alt="+1 Speed Keyboard Escape" width="400" /> | <img src="./images/bridger.png" alt="bridger: WESTERN" width="400" /> |
 
 ...and many more Roblox games.
 
