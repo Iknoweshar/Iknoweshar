@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Iknoweshar, Roblox anti-cheat developer">
+<style>
+text{font-family:'Courier New',Consolas,monospace}
+.h{font-size:76px;font-weight:700;letter-spacing:4px}
+.a{fill:#5c1620;font-size:15px}
+.scan{animation:s 5s linear infinite}
+@keyframes s{from{transform:translateY(-60px)}to{transform:translateY(300px)}}
+.c{animation:b 1s steps(2,jump-none) infinite}
+@keyframes b{from{opacity:1}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.scan,.c{animation:none}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff1f3d" stop-opacity="0"/><stop offset="1" stop-color="#ff1f3d" stop-opacity=".2"/></linearGradient></defs>
+<rect width="1000" height="300" fill="#0a0a0c"/>
+<g class="a">
+<text x="730" y="50">push  rbp</text><text x="730" y="76">mov   rbp, rsp</text><text x="730" y="102">sub   rsp, 0x20</text><text x="730" y="128">call  verify_client</text><text x="730" y="154">test  eax, eax</text><text x="730" y="180">jnz   .clean</text><text x="730" y="206">call  drop_player</text><text x="730" y="232">.clean:</text><text x="730" y="258">leave</text><text x="730" y="284">ret</text>
+</g>
+<rect class="scan" width="1000" height="60" fill="url(#g)"/>
+<rect width="8" height="300" fill="#ff1f3d"/>
+<text class="h" x="53" y="143" fill="#ff1f3d">IKNOWESHAR</text>
+<text class="h" x="50" y="140" fill="#fff">IKNOWESHAR</text>
+<text x="54" y="190" font-size="24" fill="#ff1f3d">ROBLOX ANTI-CHEAT DEVELOPER</text>
+<text x="54" y="228" font-size="19" fill="#a5a5ad">&gt; i know how they get in.<tspan class="c" fill="#ff1f3d"> █</tspan></text>
+</svg>
